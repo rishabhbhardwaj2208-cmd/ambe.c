@@ -1,0 +1,37 @@
+:root {
+  /* Colour */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-active: #1e40af;
+  --color-primary-light: #dbeafe;
+  --color-canvas: #ffffff;
+  --color-surface: #f8fafc;
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #475569;
+  --color-border: rgba(15, 23, 42, 0.09);
+  --color-glass-border: rgba(255, 255, 255, 0.3);
+
+  /* Spacing */
+  --space-section: clamp(5rem, 10vw, 9rem);
+  --space-container: clamp(1.25rem, 4vw, 2.5rem);
+
+  /* Shape */
+  --radius-button: 0.875rem;
+  --radius-card: 1.5rem;
+  --radius-glass: 1.25rem;
+
+  /* Elevation */
+  --shadow-soft: 0 8px 30px rgba(15, 23, 42, 0.06);
+  --shadow-card: 0 18px 50px -20px rgba(15, 23, 42, 0.16);
+  --shadow-glass: 0 12px 35px -14px rgba(15, 23, 42, 0.16);
+
+  /* Glass */
+  --glass-background: rgba(255, 255, 255, 0.78);
+  --glass-blur: 18px;
+
+  /* Motion */
+  --duration-fast: 300ms;
+  --duration-normal: 500ms;
+  --duration-slow: 700ms;
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+}
