@@ -1,37 +1,85 @@
 :root {
-  /* Colour */
-  --color-primary: #2563eb;
-  --color-primary-hover: #1d4ed8;
-  --color-primary-active: #1e40af;
-  --color-primary-light: #dbeafe;
-  --color-canvas: #ffffff;
-  --color-surface: #f8fafc;
-  --color-text-primary: #0f172a;
-  --color-text-secondary: #475569;
-  --color-border: rgba(15, 23, 42, 0.09);
-  --color-glass-border: rgba(255, 255, 255, 0.3);
+  --color-primary: #000000;
+  --color-primary-dark: #1A1A1A;
+  --color-primary-light: #E5E5E5;
+  --color-primary-50: #FAFAFA;
 
-  /* Spacing */
-  --space-section: clamp(5rem, 10vw, 9rem);
-  --space-container: clamp(1.25rem, 4vw, 2.5rem);
+  --color-accent: #2563EB;
+  --color-accent-dark: #1D4ED8;
+  --color-accent-light: #DBEAFE;
 
-  /* Shape */
-  --radius-button: 0.875rem;
+  --color-canvas: #FCFBF8;
+  --color-surface: #FFFFFF;
+  --color-surface-elevated: rgba(255, 255, 255, 0.55);
+
+  --color-text-primary: #0A0A0A;
+  --color-text-secondary: #3F3F46;
+  --color-text-muted: #71717A;
+
+  --color-border: #E4E4E7;
+  --color-border-subtle: #F4F4F5;
+  --color-divider: #F4F4F5;
+
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+
+  --gradient-hero: linear-gradient(180deg, #FAFAFA 0%, #FCFBF8 100%);
+  --gradient-glow: radial-gradient(900px circle at 50% 20%, rgba(37, 99, 235, 0.08), transparent 55%);
+  --gradient-glow-soft: radial-gradient(700px circle at 80% 80%, rgba(37, 99, 235, 0.05), transparent 60%);
+  --gradient-section: radial-gradient(1200px circle at 50% 0%, rgba(37, 99, 235, 0.04), transparent 50%);
+  --gradient-card: linear-gradient(160deg, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.45) 100%);
+  --gradient-text: linear-gradient(135deg, #000000 0%, #3F3F46 100%);
+  --gradient-accent: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+  --gradient-button: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+  --gradient-shimmer: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.8) 50%, transparent 100%);
+  --gradient-footer: radial-gradient(800px circle at 50% 100%, rgba(37, 99, 235, 0.05), transparent 60%);
+
+  --color-glass-border: rgba(255, 255, 255, 0.55);
+  --glass-background: rgba(255, 255, 255, 0.55);
+  --glass-background-heavy: rgba(255, 255, 255, 0.62);
+  --glass-blur: 26px;
+  --shadow-glass: 0 8px 40px rgba(15, 23, 42, 0.06);
+  --shadow-glass-intense: 0 24px 64px rgba(15, 23, 42, 0.08);
+
+  --glow-primary: 0 0 60px rgba(0, 0, 0, 0.04);
+  --glow-accent: 0 0 80px rgba(37, 99, 235, 0.12);
+  --glow-soft: 0 0 40px rgba(0, 0, 0, 0.03);
+
+  --radius-sm: 0.75rem;
+  --radius-input: 1.125rem;
   --radius-card: 1.5rem;
-  --radius-glass: 1.25rem;
+  --radius-hero: 2rem;
+  --radius-nav: 2rem;
+  --radius-button: 9999px;
+  --radius-full: 9999px;
 
-  /* Elevation */
-  --shadow-soft: 0 8px 30px rgba(15, 23, 42, 0.06);
-  --shadow-card: 0 18px 50px -20px rgba(15, 23, 42, 0.16);
-  --shadow-glass: 0 12px 35px -14px rgba(15, 23, 42, 0.16);
+  --shadow-soft: 0 4px 20px rgba(15, 23, 42, 0.04);
+  --shadow-card: 0 8px 32px rgba(15, 23, 42, 0.06);
+  --shadow-elevated: 0 20px 56px rgba(15, 23, 42, 0.08);
+  --shadow-hover: 0 24px 48px rgba(15, 23, 42, 0.1);
+  --shadow-button: 0 8px 24px rgba(37, 99, 235, 0.22);
+  --shadow-button-hover: 0 12px 32px rgba(37, 99, 235, 0.28);
+  --shadow-nav: 0 16px 48px rgba(15, 23, 42, 0.06);
 
-  /* Glass */
-  --glass-background: rgba(255, 255, 255, 0.78);
-  --glass-blur: 18px;
-
-  /* Motion */
-  --duration-fast: 300ms;
-  --duration-normal: 500ms;
+  --duration-fast: 250ms;
+  --duration-normal: 400ms;
   --duration-slow: 700ms;
-  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-slower: 1000ms;
+  --ease-unicorn: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-base: var(--duration-normal) var(--ease-unicorn);
+  --transition-fast: var(--duration-fast) var(--ease-unicorn);
+  --transition-slow: var(--duration-slow) var(--ease-unicorn);
+
+  --space-container: 1.5rem;
+  --space-section: 3.5rem;
+  --space-heading-gap: 1.5rem;
+  --space-content-gap: 3rem;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --space-container: 4rem;
+    --space-section: 5rem;
+  }
 }

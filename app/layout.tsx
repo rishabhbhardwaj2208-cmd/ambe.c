@@ -18,8 +18,19 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ambeshwari.com"),
-  title: { default: "Ambeshwari — Biology & Science Educator", template: "%s | Ambeshwari" },
-  description: "A calm, rigorous learning space for Biology and Science students.",
+  title: { default: "Ambeshwari — Premium Biology & Science Education", template: "%s | Ambeshwari" },
+  description:
+    "Trusted by hundreds of students. Concept-based Biology and Science education for Classes 9–12 across CBSE, ICSE, and International Boards.",
+  keywords: ["Biology tutor", "Science teacher", "CBSE", "ICSE", "IB", "IGCSE", "online classes", "Ambeshwari"],
+  openGraph: {
+    title: "Ambeshwari — Premium Biology & Science Education",
+    description: "Concept-based learning with 15+ years of teaching excellence.",
+    url: "https://ambeshwari.com",
+    siteName: "Ambeshwari",
+    locale: "en_IN",
+    type: "website",
+  },
+  robots: { index: true, follow: true },
 };
 
 export const viewport: Viewport = {
@@ -31,7 +42,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${jakarta.variable} ${inter.variable}`}>
-      <body>
+      <body className="antialiased">
         <Providers>
           <Navbar />
           {children}

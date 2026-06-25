@@ -1,7 +1,14 @@
 "use client";
 
-import { MotionConfig } from "framer-motion";
+import { LazyMotion, MotionConfig, domAnimation } from "framer-motion";
+import { transitions } from "@/lib/motion";
 
 export function Providers({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <MotionConfig reducedMotion="user">{children}</MotionConfig>;
+  return (
+    <LazyMotion features={domAnimation} strict>
+      <MotionConfig reducedMotion="user" transition={transitions.default}>
+        {children}
+      </MotionConfig>
+    </LazyMotion>
+  );
 }

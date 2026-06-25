@@ -1,0 +1,29 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /demoBookings/{bookingId} {
+      allow create: if request.resource.data.keys().hasAll([
+        'studentName',
+        'email',
+        'phoneNumber',
+        'class',
+        'board',
+        'preferredTime',
+        'createdAt'
+      ]);
+      allow read, update, delete: if false;
+    }
+
+    match /contactMessages/{messageId} {
+      allow create: if request.resource.data.keys().hasAll([
+        'name',
+        'email',
+        'phoneNumber',
+        'message',
+        'createdAt'
+      ]);
+      allow read, update, delete: if false;
+    }
+  }
+}

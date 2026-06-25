@@ -16,11 +16,30 @@ const config = {
     },
     extend: {
       colors: {
-        primary: { DEFAULT: "var(--color-primary)", light: "var(--color-primary-light)" },
-        canvas: "var(--color-canvas)",
-        surface: "var(--color-surface)",
+        /* Legacy aliases (navbar, footer, older components) */
+        primary: { DEFAULT: "var(--color-primary)", light: "var(--color-primary-light)", dark: "var(--color-primary-dark)", 50: "var(--color-primary-50)" },
         ink: { DEFAULT: "var(--color-text-primary)", muted: "var(--color-text-secondary)" },
         line: "var(--color-border)",
+
+        /* New Ethereal Frost tokens */
+        accent: { DEFAULT: "var(--color-accent)", light: "var(--color-accent-light)" },
+        canvas: "var(--color-canvas)",
+        surface: "var(--color-surface)",
+
+        /* Semantic text colors — used as text-text-primary, text-text-secondary, text-text-muted */
+        text: {
+          primary: "var(--color-text-primary)",
+          secondary: "var(--color-text-secondary)",
+          muted: "var(--color-text-muted)",
+        },
+
+        /* Semantic border colors — used as border-border, border-border-subtle */
+        border: {
+          DEFAULT: "var(--color-border)",
+          subtle: "var(--color-border-subtle)",
+        },
+
+        divider: "var(--color-divider)",
       },
       fontFamily: {
         sans: ["var(--font-jakarta)", "ui-sans-serif", "system-ui", "sans-serif"],
@@ -48,11 +67,18 @@ const config = {
         soft: "var(--shadow-soft)",
         card: "var(--shadow-card)",
         glass: "var(--shadow-glass)",
+        elevated: "var(--shadow-elevated)",
+        hover: "var(--shadow-hover)",
+        button: "var(--shadow-button)",
+        "button-hover": "var(--shadow-button-hover)",
       },
       transitionDuration: {
         fast: "var(--duration-fast)",
         normal: "var(--duration-normal)",
         slow: "var(--duration-slow)",
+      },
+      transitionTimingFunction: {
+        unicorn: "cubic-bezier(0.16, 1, 0.3, 1)",
       },
     },
   },

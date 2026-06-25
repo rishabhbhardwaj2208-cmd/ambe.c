@@ -4,18 +4,20 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex min-h-12 items-center justify-center gap-2 rounded-button px-5 py-3 text-sm font-semibold transition-[color,background-color,border-color,box-shadow,transform] duration-fast ease-out focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary/20 disabled:pointer-events-none disabled:opacity-45 active:translate-y-px",
+  "inline-flex min-h-[3.75rem] items-center justify-center gap-2 rounded-button px-6 py-3 text-base font-semibold transition-all duration-normal ease-unicorn focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-accent/20 disabled:pointer-events-none disabled:opacity-45 hover:-translate-y-0.5 active:translate-y-0",
   {
     variants: {
       variant: {
-        primary: "bg-primary text-white shadow-soft hover:bg-blue-700 hover:shadow-card",
-        secondary: "border border-primary/20 bg-primary-light/55 text-blue-800 hover:border-primary/35 hover:bg-primary-light",
-        ghost: "text-ink-muted hover:bg-slate-100 hover:text-ink",
+        primary:
+          "bg-gradient-to-br from-[#2563EB] to-[#1D4ED8] text-white shadow-button hover:shadow-button-hover",
+        secondary:
+          "glass-card border border-white/55 bg-white/55 text-text-primary shadow-soft hover:bg-white/70 hover:shadow-card",
+        ghost: "text-text-secondary hover:bg-black/[0.03] hover:text-text-primary",
       },
       size: {
-        default: "min-h-12 px-5",
-        large: "min-h-14 px-7 text-base",
-        icon: "size-12 p-0",
+        default: "min-h-[3.75rem] px-6",
+        large: "min-h-[3.75rem] px-8 text-base",
+        icon: "size-[3.75rem] p-0",
       },
     },
     defaultVariants: { variant: "primary", size: "default" },
