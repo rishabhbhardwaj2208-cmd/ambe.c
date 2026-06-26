@@ -64,20 +64,20 @@ export function FooterSection() {
             <h4 className="text-xs font-bold uppercase tracking-[0.14em] text-text-primary">Contact</h4>
             <div className="mt-5 space-y-4">
               <a
-                href="mailto:info@ambeshwari.com"
+                href="mailto:ambeshwari.com@gmail.com"
                 className="glass-card flex items-center gap-3 p-4 transition-all duration-normal hover:shadow-elevated"
               >
                 <Mail className="size-4 text-accent" />
-                <span className="text-sm font-medium text-text-primary">info@ambeshwari.com</span>
+                <span className="text-sm font-medium text-text-primary">ambeshwari.com@gmail.com</span>
               </a>
               <a
-                href="https://wa.me/919876543210"
+                href="https://wa.me/919650133369"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="glass-card flex items-center gap-3 p-4 transition-all duration-normal hover:shadow-elevated"
               >
                 <MessageCircle className="size-4 text-accent" />
-                <span className="text-sm font-medium text-text-primary">+91 98765 43210</span>
+                <span className="text-sm font-medium text-text-primary">+91 9650133369</span>
               </a>
             </div>
           </div>
