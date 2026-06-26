@@ -50,8 +50,8 @@ export function AboutSection() {
           className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16"
         >
 
-          <div className="order-2 flex justify-center lg:order-1 lg:col-span-5">
-            <m.div variants={staggerItem} className="relative w-full max-w-[26rem] lg:max-w-none">
+          <div className="order-2 flex justify-center lg:order-1 lg:col-span-5 w-full">
+            <m.div variants={staggerItem} className="relative w-full max-w-[18rem] sm:max-w-[26rem] lg:max-w-none mx-auto">
               <div className="glass-card-hero overflow-hidden p-2 shadow-elevated">
                 <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem]">
                   <Image
@@ -75,27 +75,27 @@ export function AboutSection() {
               <h2 id="about-title" className="section-title text-h2">Meet Ambeshwari Ma&apos;am</h2>
             </m.div>
 
-            <m.div variants={staggerItem} className="mt-8 border-l-2 border-accent/25 pl-6">
-              <h3 className="text-h3 font-semibold text-text-primary leading-snug">
+            <m.div variants={staggerItem} className="mt-8 border-l-2 border-accent/25 pl-4 sm:pl-6">
+              <h3 className="text-xl sm:text-h3 font-semibold text-text-primary leading-snug">
                 "More than a teacher. A mentor dedicated to helping every student understand, not memorize."
               </h3>
             </m.div>
 
-            <m.div variants={staggerItem} className="mt-8 space-y-5">
-              <p className="section-subtitle !mt-0 max-w-none">
+            <m.div variants={staggerItem} className="mt-6 sm:mt-8 space-y-5">
+              <p className="section-subtitle !mt-0 max-w-none text-sm sm:text-base">
                 Every student learns differently. Over the years, I have worked with students from different boards, learning styles, and academic backgrounds. My teaching approach focuses on simplifying complex concepts, encouraging curiosity, and building confidence so that students don&apos;t just prepare for examinations—they truly understand the subject.
               </p>
             </m.div>
 
             <m.div
               variants={staggerItem}
-              className="mt-12 w-full glass-card p-8"
+              className="mt-8 sm:mt-12 w-full glass-card p-5 sm:p-8"
             >
               <h4 className="font-sans text-xs font-bold uppercase tracking-wider text-text-muted mb-5">
                 Our Educational Pillars
               </h4>
 
-              <div className="flex gap-1 border-b border-divider pb-4 overflow-x-auto no-scrollbar">
+              <div className="flex flex-wrap gap-2 border-b border-divider pb-4">
                 {coreValues.map((tab) => {
                   const Icon = tab.icon;
                   const isActive = activeTab === tab.id;
@@ -103,11 +103,11 @@ export function AboutSection() {
                     <button
                       key={tab.id}
                       onClick={() => setActiveTab(tab.id)}
-                      className={`relative flex items-center gap-2.5 px-4 py-2.5 text-sm font-semibold rounded-[1rem] transition-all whitespace-nowrap ${
+                      className={`relative flex items-center gap-2 px-3 py-2 text-[0.8rem] sm:px-4 sm:py-2.5 sm:text-sm font-semibold rounded-[1rem] transition-all whitespace-nowrap ${
                         isActive ? "text-text-primary" : "text-text-muted hover:text-text-primary hover:bg-black/[0.02]"
                       }`}
                     >
-                      <Icon className={`size-4.5 transition-colors ${isActive ? "text-accent" : ""}`} />
+                      <Icon className={`size-4 sm:size-4.5 transition-colors ${isActive ? "text-accent" : ""}`} />
                       <span>{tab.title}</span>
                       {isActive && (
                         <m.div
@@ -134,10 +134,10 @@ export function AboutSection() {
                         exit="exit"
                         className="space-y-2"
                       >
-                        <h5 className="font-sans text-base font-bold text-text-primary">
+                        <h5 className="font-sans text-sm sm:text-base font-bold text-text-primary">
                           {tab.title} Approach
                         </h5>
-                        <p className="font-secondary text-[0.95rem] leading-relaxed text-text-secondary">
+                        <p className="font-secondary text-sm sm:text-[0.95rem] leading-relaxed text-text-secondary">
                           {tab.description}
                         </p>
                       </m.div>

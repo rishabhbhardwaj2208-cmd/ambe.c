@@ -100,7 +100,7 @@ export function ContactSection() {
                   </div>
                   <div>
                     <h4 className="font-sans text-[10px] font-bold uppercase tracking-wider text-text-muted">Email Address</h4>
-                    <p className="font-sans text-base font-bold text-text-primary mt-0.5">info@ambeshwari.com</p>
+                    <p className="font-sans text-base font-bold text-text-primary mt-0.5">ambeshwari.com@gmail.com</p>
                   </div>
                 </div>
               </m.div>
@@ -112,7 +112,7 @@ export function ContactSection() {
                   </div>
                   <div>
                     <h4 className="font-sans text-[10px] font-bold uppercase tracking-wider text-text-muted">WhatsApp / Call</h4>
-                    <p className="font-sans text-base font-bold text-text-primary mt-0.5">+91 98765 43210</p>
+                    <p className="font-sans text-base font-bold text-text-primary mt-0.5">+91 9650133369</p>
                   </div>
                 </div>
               </m.div>
